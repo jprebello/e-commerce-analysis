@@ -29,47 +29,59 @@ Extrair insights de negócio a partir de dados de um e-commerce, com foco em rec
 ## Variáveis
 1. InvoiceNo
 
-Tipo: Qualitativo Nominal (string)
-Descrição: Código do pedido (transação)
-Detalhe: Começa com "C" → Indica cancelamento
+    Tipo: Qualitativo Nominal (string)
+
+    Descrição: Código do pedido (transação)
+
+    Detalhe: Começa com "C" → Indica cancelamento
 
 2. StockCode
 
-Tipo: Qualitativo Nominal (string)
-Descrição: Código do produto
-Detalhe: Cada código representa um item diferente
+    Tipo: Qualitativo Nominal (string)
+
+    Descrição: Código do produto
+
+    Detalhe: Cada código representa um item diferente
 
 3. Description
 
-Tipo: Qualitativo Nominal (string)
-Descrição: Nome/descrição do produto
+    Tipo: Qualitativo Nominal (string)
+
+    Descrição: Nome/descrição do produto
 
 4. Quantity
 
-Tipo: Quantitativo Discreto (inteiro)
-Descrição: Quantidade de unidades compradas por item na transação
-Detalhe: Valores negativos → Indicam devoluções
+    Tipo: Quantitativo Discreto (inteiro)
+
+    Descrição: Quantidade de unidades compradas por item na transação
+
+    Detalhe: Valores negativos → Indicam devoluções
 
 5. InvoiceDate
 
-Tipo: Data/Hora (datetime)
-Descrição: Data e hora em que a transação foi realizada
+    Tipo: Data/Hora (datetime)
 
-6. UnitPrice
+    Descrição: Data e hora em que a transação foi realizada
 
-Tipo: Quantitativo Contínuo (float)
-Descrição: Preço unitário do produto (em libra esterlina £)
+7. UnitPrice
+
+    Tipo: Quantitativo Contínuo (float)
+
+    Descrição: Preço unitário do produto (em libra esterlina £)
 
 7. CustomerID
 
-Tipo: Qualitativo Nominal (inteiro)
-Descrição: Identificador único do cliente
-Detalhe: Pode conter valores nulos (clientes não identificados)
+    Tipo: Qualitativo Nominal (inteiro)
+
+    Descrição: Identificador único do cliente
+
+    Detalhe: Pode conter valores nulos (clientes não identificados)
 
 8. Country
 
-Tipo: Qualitativo Nominal (string)
-Descrição: País de origem do cliente
+    Tipo: Qualitativo Nominal (string)
+
+    Descrição: País de origem do cliente
 
 ## Limpeza e Preparação dos Dados com pandas
 - Converter o tipo de InvoiceDate para data e o de CustomerID para inteiro.
@@ -102,25 +114,25 @@ Descrição: País de origem do cliente
 
 1. KPIs
 
-Receita Total, Ticket Médio, Pedidos Totais, Taxa de Devolução.
+    Receita Total, Ticket Médio, Pedidos Totais, Taxa de Devolução.
 
-*Foram desconsiderados os pedidos cancelados e devoluções na receita total, no ticket médio e nos pedidos totais.*
+    *Foram desconsiderados os pedidos cancelados e devoluções na receita total, no ticket médio e nos pedidos totais.*
 
 2. Gráfico de Linhas
 
-Receita por Período.
+    Receita por Período.
 
 3. Gráfico de Barras
 
-Top 10 Produtos por Receita
+    Top 10 Produtos por Receita
 
 4. Gráfico de Mapa
 
-Receita por Região
+    Receita por Região
 
 5. Gráfico de Colunas
 
-Cancelamentos por Período
+    Cancelamentos por Período
 
 ## Extração de Insights
 
